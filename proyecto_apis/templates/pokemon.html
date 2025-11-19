@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API de Pokémon</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+</head>
+<body>
+    <div class="container">
+        <button class="home-btn" onclick="location.href='index.html'">🏠 Volver al Inicio</button>
+        
+        <div class="api-container">
+            <h1>⚡ API de Pokémon</h1>
+            <p>Busca información de cualquier Pokémon por nombre o número</p>
+            
+            <div class="search-form">
+                <input type="text" id="pokemonInput" placeholder="Nombre o ID del Pokémon..." class="search-input">
+                <button onclick="getPokemon()" class="search-btn">Buscar Pokémon</button>
+            </div>
+            
+            <div id="pokemonResult" class="result-container" style="display: none;"></div>
+        </div>
+
+        <footer>
+            <p>Diseñado por Daysi Britos - 2025</p>
+        </footer>
+    </div>
+
+    <script src="../statics/js/pokemon.js"></script>
+</body>
+</html>

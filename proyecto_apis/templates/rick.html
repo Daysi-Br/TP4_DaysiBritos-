@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API de Rick & Morty</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+</head>
+<body>
+    <div class="container">
+        <button class="home-btn" onclick="location.href='index.html'">🏠 Volver al Inicio</button>
+        
+        <div class="api-container">
+            <h1>👽 API de Rick & Morty</h1>
+            <p>Busca personajes de Rick & Morty por ID (1-826)</p>
+            
+            <div class="search-form">
+                <input type="number" id="characterInput" placeholder="ID del personaje (1-826)..." class="search-input" min="1" max="826">
+                <button onclick="getCharacter()" class="search-btn">Buscar Personaje</button>
+            </div>
+            
+            <div id="characterResult" class="result-container" style="display: none;"></div>
+        </div>
+
+        <footer>
+            <p>Diseñado por Daysi Britos - 2025</p>
+        </footer>
+    </div>
+
+    <script src="../statics/js/rick.js"></script>
+</body>
+</html>

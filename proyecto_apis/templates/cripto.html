@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API de Criptomonedas</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+</head>
+<body>
+    <div class="container">
+        <button class="home-btn" onclick="location.href='index.html'">🏠 Volver al Inicio</button>
+        
+        <div class="api-container">
+            <h1>💰 API de Criptomonedas</h1>
+            <p>Consulta información en tiempo real de criptomonedas populares</p>
+            
+            <div class="search-form">
+                <select id="cryptoSelect" class="search-input">
+                    <option value="">Selecciona una criptomoneda</option>
+                    <option value="bitcoin">Bitcoin (BTC)</option>
+                    <option value="ethereum">Ethereum (ETH)</option>
+                    <option value="cardano">Cardano (ADA)</option>
+                    <option value="ripple">Ripple (XRP)</option>
+                    <option value="dogecoin">Dogecoin (DOGE)</option>
+                    <option value="solana">Solana (SOL)</option>
+                    <option value="polkadot">Polkadot (DOT)</option>
+                </select>
+                <button onclick="getCrypto()" class="search-btn">Buscar Cripto</button>
+            </div>
+            
+            <div id="cryptoResult" class="result-container" style="display: none;"></div>
+        </div>
+
+        <footer>
+            <p>Diseñado por Daysi Britos - 2025</p>
+        </footer>
+    </div>
+
+    <script src="../statics/js/cripto.js"></script>
+</body>
+</html>
